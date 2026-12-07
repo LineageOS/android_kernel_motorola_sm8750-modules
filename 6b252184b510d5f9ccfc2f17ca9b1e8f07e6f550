@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "301262c0_1f4ebb10",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33800
+      },
+      "writtenOn": "2026-12-07T10:17:12Z",
+      "side": 1,
+      "message": "Might be a moto derp, I guess should be added to `wlan_hdd_cfg.h`",
+      "revId": "6b252184b510d5f9ccfc2f17ca9b1e8f07e6f550",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
