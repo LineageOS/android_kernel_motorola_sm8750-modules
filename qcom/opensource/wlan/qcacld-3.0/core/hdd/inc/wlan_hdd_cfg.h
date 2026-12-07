@@ -227,6 +227,8 @@ enum wmm_user_mode hdd_to_csr_wmm_mode(uint8_t mode);
 
 QDF_STATUS hdd_update_mac_config(struct hdd_context *hdd_ctx);
 #ifdef MOTO_UTAGS_MAC
+QDF_STATUS hdd_get_bootconfig_by_key(struct device_node *chosen_node,
+      	                            char const *key, char *value);
 QDF_STATUS hdd_update_mac_serial(struct hdd_context *hdd_ctx);
 QDF_STATUS hdd_generate_random_mac_from_serialno(char *serialNo,
                      int serialength, char *computedMac);
